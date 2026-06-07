@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Book Bus Pass</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>Bus Pass Booking</h1>
+
+    <form id="bookingForm">
+
+        <input type="text" id="passengerName" placeholder="Passenger Name" required>
+
+        <input type="text" id="source" placeholder="Source" required>
+
+        <input type="text" id="destination" placeholder="Destination" required>
+
+        <select id="passType" required>
+            <option value="">Select Pass Type</option>
+            <option value="Daily">Daily Pass</option>
+            <option value="Weekly">Weekly Pass</option>
+            <option value="Monthly">Monthly Pass</option>
+        </select>
+
+        <button type="submit">Book Pass</button>
+
+    </form>
+
+    <br>
+
+    <a href="history.html">
+        <button>View Booking History</button>
+    </a>
+
+</div>
+
+<script src="booking.js"></script>
+
+</body>
+</html>
